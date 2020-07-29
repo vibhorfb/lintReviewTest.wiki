@@ -1,1 +1,1 @@
-[page](wiki.git)
+[page](second-page)
