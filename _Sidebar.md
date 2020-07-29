@@ -1,1 +1,1 @@
-[page](https://github.com/vibhorfb/lintReviewTest.wiki.git)
+[page](wiki.git)
